@@ -1,53 +1,110 @@
 <h1 align="center">Hi, I'm Dehemi Wijesuriya 👋</h1>
 
 <p align="center">
-  <strong>Software Engineering · Full-Stack Development · Creative Web Experiences</strong>
+  <strong>Software Engineering · Full-Stack Development · Creative Technology</strong>
 </p>
 
 <p align="center">
-  Building thoughtful digital experiences that combine design, engineering, and practical problem-solving.
+  I build thoughtful digital experiences that bring together design, engineering and practical problem-solving.
+</p>
+
+<p align="center">
+  <a href="#about-me">About</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#technical-toolkit">Tech Stack</a> ·
+  <a href="https://github.com/dehemi21nova?tab=repositories">Repositories</a>
 </p>
 
 ---
 
 ## About me
 
-I'm Dehemi, and I enjoy turning ideas into interactive, user-focused software. My work explores modern web development, system design, and creative interfaces.
+I'm Dehemi, a Sri Lanka-based developer exploring software engineering, full-stack web development and interactive digital experiences. My projects combine user-focused interfaces, application architecture, data-driven workflows and creative technology.
 
-## Technologies I work with
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express, Java, Spring Boot |
-| Data & APIs | MongoDB, REST APIs |
-| Interactive experiences | Three.js, React Three Fiber, motion and animation |
-| Development tools | Git, GitHub, npm, Vite |
-
-## What I'm building
-
-- **Web experiences** — Responsive, accessible interfaces with attention to visual detail.
-- **Full-stack applications** — Application architecture, authentication, and data-driven workflows.
-- **Creative technology** — Interactive 3D experiences and purposeful motion.
-- **Software engineering projects** — Applying engineering concepts to practical, real-world problems.
+- **Web development:** Responsive interfaces, modern React applications and full-stack systems.
+- **Software engineering:** Authentication, REST APIs, data modelling, testing and maintainable architecture.
+- **Creative technology:** 3D interfaces, animation and motion-driven interaction.
+- **Team projects:** Academic and competition-based development, in addition to personal work.
 
 ## Featured projects
 
-| Project | Overview | Stack |
+| Project | Focus | Technologies |
 | --- | --- | --- |
-| [Personal Portfolio](https://github.com/dehemi21nova/dehemi-portfolio) | Personal developer portfolio and creative web experiences; under development. | Next.js, React, TypeScript, Tailwind CSS |
-| [Interactive 3D Badge](https://github.com/dehemi21nova/interactive-3D-badge-dehemi) | Interactive identity badge with physical motion and 3D controls. | React, Three.js, React Three Fiber, Rapier |
-| [Child Bubbly](https://github.com/dehemi21nova/child-bubbly-secound-year-project) | Academic group project for school administration and learning management. | Node.js, Express, MongoDB, Socket.IO |
-| [novaForge](https://github.com/dehemi21nova/novaForge-BCS-competition) | Smart mobility frontend developed for a technology competition. | React, Vite, CSS, Leaflet |
+| [Personal Portfolio](https://github.com/dehemi21nova/dehemi-portfolio) | Developer portfolio and creative web experience | Next.js · React · TypeScript · Tailwind CSS |
+| [Interactive 3D Badge](https://github.com/dehemi21nova/interactive-3D-badge-dehemi) | Physics-driven interactive identity card | React · Three.js · React Three Fiber · Rapier |
+| [Child Bubbly](https://github.com/dehemi21nova/child-bubbly-secound-year-project) | School administration and learning management group project | Node.js · Express · MongoDB · Socket.IO |
+| [novaForge](https://github.com/dehemi21nova/novaForge-BCS-competition) | Smart mobility competition frontend | React · Vite · Leaflet · CSS |
 
-## My approach
+### 01 — Personal Portfolio
 
-- Build with clarity and maintainability in mind.
-- Keep learning through hands-on projects and collaboration.
-- Focus on the experience as well as the implementation.
+A personal website that brings my profile, education, volunteering, skills, projects and articles into one experience.
+
+- Next.js App Router and reusable React components.
+- Motion-driven layouts and structured content.
+- Server-side contact form integration.
+- Source repository is public; the portfolio website is not being published at this stage.
+
+[Explore repository](https://github.com/dehemi21nova/dehemi-portfolio)
+
+### 02 — Interactive 3D Badge
+
+An experimental identity card rendered in 3D with a physics-based lanyard.
+
+- Drag, release, stabilize and directionally flip the card.
+- Dynamic front and back textures rendered from React components.
+- QR code integration and a dedicated physics scene.
+
+[Explore repository](https://github.com/dehemi21nova/interactive-3D-badge-dehemi)
+
+### 03 — Child Bubbly
+
+A second-year academic **group project** for school administration and learning management.
+
+- Role-based dashboards for administrators, teachers and students.
+- Lessons, assignments, grading, attendance and classroom workflows.
+- MongoDB-backed data and real-time messaging through Socket.IO.
+- Existing project documentation includes a demonstration link and test history.
+
+[Explore repository](https://github.com/dehemi21nova/child-bubbly-secound-year-project)
+
+### 04 — novaForge
+
+A competition frontend exploring smart mobility and interactive travel experiences.
+
+- Destination discovery and a journey visualization interface.
+- Animated city scene, responsive layouts and glassmorphism-inspired design.
+- Leaflet-based route demonstration using simulated journey data.
+
+[Explore repository](https://github.com/dehemi21nova/novaForge-BCS-competition)
+
+## Technical toolkit
+
+| Discipline | Tools and technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express.js, Java, Spring Boot |
+| Databases & APIs | MongoDB, REST APIs |
+| 3D & motion | Three.js, React Three Fiber, Rapier, animation |
+| Mapping | Leaflet, React Leaflet |
+| Developer workflow | Git, GitHub, npm, Vite, GitHub Actions |
+
+## Engineering approach
+
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Design the experience]
+    B --> C[Build the application]
+    C --> D[Validate and test]
+    D --> E[Document and improve]
+```
+
+I value clarity, maintainability and honest project documentation. Each project repository provides its own setup instructions, implementation details and limitations.
+
+## Connect
+
+- [GitHub profile](https://github.com/dehemi21nova)
+- [All public repositories](https://github.com/dehemi21nova?tab=repositories)
 
 ---
 
-<p align="center">
-  <a href="https://github.com/dehemi21nova?tab=repositories">Explore my public repositories</a>
-</p>
+<p align="center"><strong>Keep learning. Build with purpose. Make technology meaningful.</strong></p>
