@@ -31,6 +31,15 @@ I'm Dehemi, and I enjoy turning ideas into interactive, user-focused software. M
 - **Creative technology** — Interactive 3D experiences and purposeful motion.
 - **Software engineering projects** — Applying engineering concepts to practical, real-world problems.
 
+## Featured projects
+
+| Project | Overview | Stack |
+| --- | --- | --- |
+| [Personal Portfolio](https://github.com/dehemi21nova/dehemi-portfolio) | Personal developer portfolio and creative web experiences; under development. | Next.js, React, TypeScript, Tailwind CSS |
+| [Interactive 3D Badge](https://github.com/dehemi21nova/interactive-3D-badge-dehemi) | Interactive identity badge with physical motion and 3D controls. | React, Three.js, React Three Fiber, Rapier |
+| [Child Bubbly](https://github.com/dehemi21nova/child-bubbly-secound-year-project) | Academic group project for school administration and learning management. | Node.js, Express, MongoDB, Socket.IO |
+| [novaForge](https://github.com/dehemi21nova/novaForge-BCS-competition) | Smart mobility frontend developed for a technology competition. | React, Vite, CSS, Leaflet |
+
 ## My approach
 
 - Build with clarity and maintainability in mind.
