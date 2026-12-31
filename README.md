@@ -1,8 +1,13 @@
-<h1 align="center">Hi, I’m Dehemi Wijesuriya 👋</h1>
+<h1 align="center">
+  <img src="assets/greeting.svg" width="600" alt="Hi, I’m Dehemi Wijesuriya 👋">
+</h1>
 
 <p align="center">
-  <strong>Information Technology Undergraduate at KDU · Sri Lanka</strong><br>
-  Full-Stack Development · UI/UX Engineering · DevOps
+  <strong>Information Technology Undergraduate at KDU🎓</strong>
+</p>
+
+<p align="center">
+  | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development
 </p>
 
 <p align="center">
