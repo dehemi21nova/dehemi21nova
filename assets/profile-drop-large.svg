@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268" role="img" aria-labelledby="title">
+<title id="title">Hi, I’m Dehemi Wijesuriya 👋</title>
+<style>
+svg{color:#33374a}@media(prefers-color-scheme:dark){svg{color:#f0efff}}
+@keyframes move{to{transform:translateX(-504px)}}@keyframes leap{0%,63%,93%,100%{transform:translateY(0)}78%{transform:translateY(-53px)}}@keyframes step{50%,100%{opacity:0}}
+@keyframes collect{0%,74%{opacity:1}76%,100%{opacity:0}}
+@keyframes bonus{0%,74%{opacity:0;transform:translateY(8px)}78%,84%{opacity:1}95%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes land{0%,90%{opacity:0;transform:translate(0,0)}93%{opacity:.75}100%{opacity:0;transform:translate(-18px,-6px)}}
+.bonus,.dust{opacity:0}
+@media(prefers-reduced-motion:no-preference){.coin{animation:collect 3.2s linear infinite}.bonus{animation:bonus 3.2s ease-out infinite}.dust{animation:land 3.2s ease-out infinite}.run{animation:move 3.2s linear infinite}.jump{animation:leap 3.2s ease-in-out infinite}.one,.two{animation:step .24s steps(1) infinite}.two{animation-delay:-.12s}}
+
+.bio{fill:#1f2328;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;text-anchor:middle}
+@media(prefers-color-scheme:dark){.bio{fill:#e6edf3}}
+@keyframes drop{
+0%,19%{transform:translate(-52px,-198px);animation-timing-function:cubic-bezier(.4,0,.82,.54)}
+76%{transform:translateY(0);animation-timing-function:ease-out}
+87%{transform:translateY(-10px);animation-timing-function:ease-in}
+100%{transform:translateY(0)}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.arrival{animation:drop 1.18s both}
+.bio{animation:appear .23s .84s both}
+.run,.jump,.bonus,.dust,.coin{animation-delay:1.18s}
+}
+</style>
+<g transform="translate(120 0)">
+  <style>
+    #greeting { font: bold 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #7656d6 }
+    @media (prefers-color-scheme: dark) { #greeting { fill: #c4b5fd } }
+    @media (prefers-reduced-motion: reduce) {
+      #greeting { clip-path: none }
+      #cursor { display: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="letters">
+      <rect x="16" width="584" height="60">
+        <animate attributeName="width" values="20.5;41;61.5;82;102.5;123;143.5;164;184.5;205;225.5;246;266.5;287;307.5;328;348.5;369;389.5;410;430.5;451;471.5;492;512.5;533;584" calcMode="discrete" dur="2.16s" repeatCount="1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text id="greeting" y="41" clip-path="url(#letters)"><tspan x="16">H</tspan><tspan x="36.5">i</tspan><tspan x="57">,</tspan><tspan x="98">I</tspan><tspan x="118.5">’</tspan><tspan x="139">m</tspan><tspan x="180">D</tspan><tspan x="200.5">e</tspan><tspan x="221">h</tspan><tspan x="241.5">e</tspan><tspan x="262">m</tspan><tspan x="282.5">i</tspan><tspan x="323.5">W</tspan><tspan x="344">i</tspan><tspan x="364.5">j</tspan><tspan x="385">e</tspan><tspan x="405.5">s</tspan><tspan x="426">u</tspan><tspan x="446.5">r</tspan><tspan x="467">i</tspan><tspan x="487.5">y</tspan><tspan x="508">a</tspan><tspan x="549" style="fill:#eba927;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
+  <rect id="cursor" visibility="hidden" x="596" y="10" width="3" height="37" fill="#9775ef">
+    <set attributeName="visibility" to="visible" begin="0s" dur="2.16s"/>
+    <animate attributeName="x" values="36.5;57;77.5;98;118.5;139;159.5;180;200.5;221;241.5;262;282.5;303;323.5;344;364.5;385;405.5;426;446.5;467;487.5;508;528.5;549;596" calcMode="discrete" dur="2.16s" repeatCount="1" fill="freeze"/>
+  </rect>
+</g>
+<g class="bio" transform="translate(420 0)"><text y="88" font-weight="bold">Information Technology Undergraduate at KDU🎓</text><text y="128" textLength="808" lengthAdjust="spacingAndGlyphs">| DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development</text></g>
+<g transform="translate(40 152) scale(1)">
+<svg width="760" height="116" overflow="hidden">
+<path stroke="#838ba3" d="M0 94.5H760"/>
+<g class="run"><g transform="translate(0 0)"><g transform="translate(496 18)"><g class="coin"><path fill="#e8a337" d="M4 0h8v2h2v2h2v8h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/><path fill="#ffda74" d="M4 2h8v2h2v8h-2v2H4v-2H2V4h2Z"/><path fill="#c67922" d="M7 4h3v8H7Z"/></g></g><g transform="translate(493 62)"><path fill="#53d8bc" d="M8 0h6v18h4V8h4v14h-8v10H8V17H0V6h4v7h4Z"/><path fill="#279d96" d="M12 2h2v30h-2zM2 14h6v3H2z"/></g><path stroke="#7884a4" d="M0 101h10m66 4h4m28-6h16m66 6h6m75-3h14m108 4h9m42-5h18"/></g><g transform="translate(504 0)"><g transform="translate(496 18)"><g><path fill="#e8a337" d="M4 0h8v2h2v2h2v8h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/><path fill="#ffda74" d="M4 2h8v2h2v8h-2v2H4v-2H2V4h2Z"/><path fill="#c67922" d="M7 4h3v8H7Z"/></g></g><g transform="translate(493 62)"><path fill="#53d8bc" d="M8 0h6v18h4V8h4v14h-8v10H8V17H0V6h4v7h4Z"/><path fill="#279d96" d="M12 2h2v30h-2zM2 14h6v3H2z"/></g><path stroke="#7884a4" d="M0 101h10m66 4h4m28-6h16m66 6h6m75-3h14m108 4h9m42-5h18"/></g><g transform="translate(1008 0)"><g transform="translate(496 18)"><g><path fill="#e8a337" d="M4 0h8v2h2v2h2v8h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/><path fill="#ffda74" d="M4 2h8v2h2v8h-2v2H4v-2H2V4h2Z"/><path fill="#c67922" d="M7 4h3v8H7Z"/></g></g><g transform="translate(493 62)"><path fill="#53d8bc" d="M8 0h6v18h4V8h4v14h-8v10H8V17H0V6h4v7h4Z"/><path fill="#279d96" d="M12 2h2v30h-2zM2 14h6v3H2z"/></g><path stroke="#7884a4" d="M0 101h10m66 4h4m28-6h16m66 6h6m75-3h14m108 4h9m42-5h18"/></g></g>
+<path fill="#a78bfa" d="M219 27h3v9h-3zm-3 3h9v3h-9zm367 25h3v9h-3zm-3 3h9v3h-9zM37 38h4v4h-4zm634-13h4v4h-4z"/>
+<g class="bonus" fill="#a78bfa"><path d="M149 15h3v9h-3zm-3 3h9v3h-9zm14-4h3v10h3v2h-10v-2h4v-7h-3v-2h3z"/></g>
+<path class="dust" fill="#8d92ac" d="M85 88h9v3h-9zm-9-4h4v3h-4zm2 7h3v2h-3z"/>
+</svg>
+<g transform="translate(90 59)"><g class="arrival" fill="currentColor"><g class="jump"><path fill="currentColor" d="M20 6h4V2h14v2h4v10H30v2h8v2h-9v6h-4v4H12v-2H8v-2H4v-4H0v-8h3v4h4v2h6v-2h4v-4h3Z"/><path fill="#101324" d="M28 6h3v4h-3zM38 9h2v2h-2z"/><path fill="#a78bfa" d="M8 16v-4h4v4zm6-4V7h4v5zm6-8V0h4v4zM16 23h11v3H16z"/><path fill="#53e1c2" d="M19 17h12v4H19zm-1 1H8v-3h10zM8 15H3v-3h5z"/><path class="one" d="M12 27h5v5h4v3h-9zm9 0h5v2h5v3H21z"/><path class="two" d="M12 27h5v5H7v-3h5zm9 0h5v5h4v3h-9z"/></g></g></g>
+</g></svg>
