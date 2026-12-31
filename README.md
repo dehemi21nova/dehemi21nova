@@ -1,17 +1,10 @@
-<h1 align="center">
-  <img src="assets/greeting-once.svg" width="600" alt="Hi, I’m Dehemi Wijesuriya 👋">
-</h1>
-
 <p align="center">
-  <strong>Information Technology Undergraduate at KDU🎓</strong>
-</p>
-
-<p align="center">
-  | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development
-</p>
-
-<p align="center">
-  <a href="#dino-loop"><img src="assets/dino-coins.svg" width="760" alt="Pixel dinosaur jumping over cacti to collect coins"></a>
+  <a href="#dino-loop">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/dehemi21nova/dehemi21nova/main/assets/profile-drop-small.svg">
+      <img src="assets/profile-drop-large.svg" width="840" alt="Hi, I’m Dehemi Wijesuriya 👋 — Information Technology Undergraduate at KDU🎓 | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development. A pixel dinosaur drops beside the greeting and jumps over cacti to collect coins.">
+    </picture>
+  </a>
 </p>
 
 ## About me
