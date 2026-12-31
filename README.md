@@ -24,9 +24,17 @@
 
 ## About me
 
-I study Information Technology at **General Sir John Kotelawala Defence University**. I like building interfaces that respond to what people do, whether they’re comparing routes on a map or dragging a 3D badge and watching it swing back into place.
+I’m an **Information Technology undergraduate at General Sir John Kotelawala Defence University (KDU)** in Sri Lanka. I’m drawn to **UI/UX engineering and software development** because I enjoy figuring out what people need to do and making that task easier.
 
-I’m exploring **DevOps**, **GitHub Actions** and **Microsoft technologies**, with a growing interest in how AI can support software development.
+For [novaForge](https://github.com/dehemi21nova/novaForge-BCS-competition), I explored how a map could help travellers compare routes by speed and environmental impact. On [Child Bubbly](https://github.com/dehemi21nova/child-bubbly-secound-year-project), I worked with a team to bring attendance, lessons and grading into one place for teachers.
+
+**What I’m learning**
+
+- **User-centred design** — how to make choices clearer in an interface.
+- **DevOps and collaboration** — how teams use Git, GitHub and automated workflows to review and deliver changes.
+- **Microsoft technologies and AI** — how emerging tools can support software development.
+
+I’m also following the **Microsoft Student Ambassador pathway** to build my leadership skills, share what I learn and connect with other students in the global tech community.
 
 ## Tech stack
 
