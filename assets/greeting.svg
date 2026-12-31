@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="60" viewBox="0 0 600 60" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m Dehemi Wijesuriya 👋</title>
+  <style>
+    text { font: bold 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #7656d6 }
+    @media (prefers-color-scheme: dark) { text { fill: #c4b5fd } }
+    @media (prefers-reduced-motion: no-preference) {
+      .letter { animation: appear 1ms step-end backwards }
+      @keyframes appear { from { opacity: 0 } to { opacity: 1 } }
+      #cursor { animation: type 2.08s steps(26,end) forwards, blink .54s step-end 4; opacity: 0 }
+      @keyframes type { to { transform: translateX(533px) } }
+      @keyframes blink { 0% { opacity: 1 } 65%,100% { opacity: 0 } }
+    }
+  </style>
+  <text y="41"><tspan class="letter" x="16" style="animation-delay:80ms">H</tspan><tspan class="letter" x="36.5" style="animation-delay:160ms">i</tspan><tspan class="letter" x="57" style="animation-delay:240ms">,</tspan><tspan class="letter" x="98" style="animation-delay:400ms">I</tspan><tspan class="letter" x="118.5" style="animation-delay:480ms">’</tspan><tspan class="letter" x="139" style="animation-delay:560ms">m</tspan><tspan class="letter" x="180" style="animation-delay:720ms">D</tspan><tspan class="letter" x="200.5" style="animation-delay:800ms">e</tspan><tspan class="letter" x="221" style="animation-delay:880ms">h</tspan><tspan class="letter" x="241.5" style="animation-delay:960ms">e</tspan><tspan class="letter" x="262" style="animation-delay:1040ms">m</tspan><tspan class="letter" x="282.5" style="animation-delay:1120ms">i</tspan><tspan class="letter" x="323.5" style="animation-delay:1280ms">W</tspan><tspan class="letter" x="344" style="animation-delay:1360ms">i</tspan><tspan class="letter" x="364.5" style="animation-delay:1440ms">j</tspan><tspan class="letter" x="385" style="animation-delay:1520ms">e</tspan><tspan class="letter" x="405.5" style="animation-delay:1600ms">s</tspan><tspan class="letter" x="426" style="animation-delay:1680ms">u</tspan><tspan class="letter" x="446.5" style="animation-delay:1760ms">r</tspan><tspan class="letter" x="467" style="animation-delay:1840ms">i</tspan><tspan class="letter" x="487.5" style="animation-delay:1920ms">y</tspan><tspan class="letter" x="508" style="animation-delay:2000ms">a</tspan><tspan class="letter" x="549" style="animation-delay:2160ms;fill:#eba927;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
+  <rect id="cursor" x="16" y="10" width="3" height="37" fill="#9775ef" opacity="0"/>
+</svg>
