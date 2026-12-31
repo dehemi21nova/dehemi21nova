@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#dino-loop"><img src="assets/dino-loop.svg" width="760" alt="Pixel dinosaur running and jumping over cacti"></a>
+  <a href="#dino-loop"><img src="assets/dino-coins.svg" width="760" alt="Pixel dinosaur jumping over cacti to collect coins"></a>
 </p>
 
 ## About me
