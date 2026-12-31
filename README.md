@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/greeting.svg?v=4" width="600" alt="Hi, I’m Dehemi Wijesuriya 👋">
+  <img src="assets/greeting-once.svg" width="600" alt="Hi, I’m Dehemi Wijesuriya 👋">
 </h1>
 
 <p align="center">
