@@ -4,13 +4,24 @@
     text { font: bold 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #7656d6 }
     @media (prefers-color-scheme: dark) { text { fill: #c4b5fd } }
     @media (prefers-reduced-motion: no-preference) {
-      .letter { animation: appear 1ms step-end backwards }
-      @keyframes appear { from { opacity: 0 } to { opacity: 1 } }
-      #cursor { animation: type 2.08s steps(26,end) forwards, blink .54s step-end 4; opacity: 0 }
-      @keyframes type { to { transform: translateX(533px) } }
+      #reveal { animation: typing 5s infinite }
+      #cursor { animation: follow 5s infinite, blink .5s step-end infinite }
+      @keyframes typing {
+        0% { width: 0px; animation-timing-function: steps(26, end) }
+        41.6% { width: 533px; animation-timing-function: step-end }
+        43.2%, 100% { width: 584px }
+      }
+      @keyframes follow {
+        0% { transform: translateX(0); animation-timing-function: steps(26, end) }
+        41.6% { transform: translateX(533px); animation-timing-function: step-end }
+        43.2%, 100% { transform: translateX(580px) }
+      }
       @keyframes blink { 0% { opacity: 1 } 65%,100% { opacity: 0 } }
     }
   </style>
-  <text y="41"><tspan class="letter" x="16" style="animation-delay:80ms">H</tspan><tspan class="letter" x="36.5" style="animation-delay:160ms">i</tspan><tspan class="letter" x="57" style="animation-delay:240ms">,</tspan><tspan class="letter" x="98" style="animation-delay:400ms">I</tspan><tspan class="letter" x="118.5" style="animation-delay:480ms">’</tspan><tspan class="letter" x="139" style="animation-delay:560ms">m</tspan><tspan class="letter" x="180" style="animation-delay:720ms">D</tspan><tspan class="letter" x="200.5" style="animation-delay:800ms">e</tspan><tspan class="letter" x="221" style="animation-delay:880ms">h</tspan><tspan class="letter" x="241.5" style="animation-delay:960ms">e</tspan><tspan class="letter" x="262" style="animation-delay:1040ms">m</tspan><tspan class="letter" x="282.5" style="animation-delay:1120ms">i</tspan><tspan class="letter" x="323.5" style="animation-delay:1280ms">W</tspan><tspan class="letter" x="344" style="animation-delay:1360ms">i</tspan><tspan class="letter" x="364.5" style="animation-delay:1440ms">j</tspan><tspan class="letter" x="385" style="animation-delay:1520ms">e</tspan><tspan class="letter" x="405.5" style="animation-delay:1600ms">s</tspan><tspan class="letter" x="426" style="animation-delay:1680ms">u</tspan><tspan class="letter" x="446.5" style="animation-delay:1760ms">r</tspan><tspan class="letter" x="467" style="animation-delay:1840ms">i</tspan><tspan class="letter" x="487.5" style="animation-delay:1920ms">y</tspan><tspan class="letter" x="508" style="animation-delay:2000ms">a</tspan><tspan class="letter" x="549" style="animation-delay:2160ms;fill:#eba927;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
+  <defs>
+    <clipPath id="window"><rect id="reveal" x="16" y="0" width="584" height="60"/></clipPath>
+  </defs>
+  <text y="41" clip-path="url(#window)"><tspan x="16">H</tspan><tspan x="36.5">i</tspan><tspan x="57">,</tspan><tspan x="98">I</tspan><tspan x="118.5">’</tspan><tspan x="139">m</tspan><tspan x="180">D</tspan><tspan x="200.5">e</tspan><tspan x="221">h</tspan><tspan x="241.5">e</tspan><tspan x="262">m</tspan><tspan x="282.5">i</tspan><tspan x="323.5">W</tspan><tspan x="344">i</tspan><tspan x="364.5">j</tspan><tspan x="385">e</tspan><tspan x="405.5">s</tspan><tspan x="426">u</tspan><tspan x="446.5">r</tspan><tspan x="467">i</tspan><tspan x="487.5">y</tspan><tspan x="508">a</tspan><tspan x="549" style="fill:#eba927;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
   <rect id="cursor" x="16" y="10" width="3" height="37" fill="#9775ef" opacity="0"/>
 </svg>
