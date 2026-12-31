@@ -11,11 +11,8 @@
   <a href="https://github.com/dehemi21nova?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"></a>
 </p>
 
-<img src="assets/developer.svg" alt="Developer — Dehemi Wijesuriya" width="100%">
-
 <p align="center">
   <a href="#about-me">About me</a> ·
-  <a href="#selected-projects">Projects</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#connect">Connect</a>
 </p>
@@ -25,15 +22,6 @@
 I study Information Technology at **General Sir John Kotelawala Defence University**. I like building interfaces that respond to what people do, whether they’re comparing routes on a map or dragging a 3D badge and watching it swing back into place.
 
 I’m exploring **DevOps**, **GitHub Actions** and **Microsoft technologies**, with a growing interest in how AI can support software development.
-
-## Selected projects
-
-| Project | What you can do | Demo |
-| --- | --- | --- |
-| [**Child Bubbly**](https://github.com/dehemi21nova/child-bubbly-secound-year-project) | Manage attendance, share lessons and grade assignments in a nursery management system I built with my team. | [Open app](https://child-bubbly.onrender.com) |
-| [**novaForge**](https://github.com/dehemi21nova/novaForge-BCS-competition) | Compare simulated routes on an interactive map in this BCS UI/UX competition prototype. | [Explore routes](https://novaforge-40t5.onrender.com/) |
-| [**Interactive 3D Badge**](https://github.com/dehemi21nova/interactive-3D-badge-dehemi) | Drag, release and flip an ID card suspended from a physics-based lanyard. | [Try the badge](https://dehemi-badge.onrender.com/) |
-| [**Personal Portfolio**](https://github.com/dehemi21nova/dehemi-portfolio) | Browse the Next.js source for my projects, articles and volunteering pages. | Source only |
 
 ## Tech stack
 
