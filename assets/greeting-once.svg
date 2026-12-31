@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="60" viewBox="0 0 600 60" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m Dehemi Wijesuriya 👋</title>
+  <style>
+    text { font: bold 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #7656d6 }
+    @media (prefers-color-scheme: dark) { text { fill: #c4b5fd } }
+    @media (prefers-reduced-motion: reduce) {
+      #greeting { clip-path: none }
+      #cursor { display: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="letters">
+      <rect x="16" width="584" height="60">
+        <animate attributeName="width" values="20.5;41;61.5;82;102.5;123;143.5;164;184.5;205;225.5;246;266.5;287;307.5;328;348.5;369;389.5;410;430.5;451;471.5;492;512.5;533;584" calcMode="discrete" dur="2.16s" repeatCount="1" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text id="greeting" y="41" clip-path="url(#letters)"><tspan x="16">H</tspan><tspan x="36.5">i</tspan><tspan x="57">,</tspan><tspan x="98">I</tspan><tspan x="118.5">’</tspan><tspan x="139">m</tspan><tspan x="180">D</tspan><tspan x="200.5">e</tspan><tspan x="221">h</tspan><tspan x="241.5">e</tspan><tspan x="262">m</tspan><tspan x="282.5">i</tspan><tspan x="323.5">W</tspan><tspan x="344">i</tspan><tspan x="364.5">j</tspan><tspan x="385">e</tspan><tspan x="405.5">s</tspan><tspan x="426">u</tspan><tspan x="446.5">r</tspan><tspan x="467">i</tspan><tspan x="487.5">y</tspan><tspan x="508">a</tspan><tspan x="549" style="fill:#eba927;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif">👋</tspan></text>
+  <rect id="cursor" visibility="hidden" x="596" y="10" width="3" height="37" fill="#9775ef">
+    <set attributeName="visibility" to="visible" begin="0s" dur="2.16s"/>
+    <animate attributeName="x" values="36.5;57;77.5;98;118.5;139;159.5;180;200.5;221;241.5;262;282.5;303;323.5;344;364.5;385;405.5;426;446.5;467;487.5;508;528.5;549;596" calcMode="discrete" dur="2.16s" repeatCount="1" fill="freeze"/>
+  </rect>
+</svg>
