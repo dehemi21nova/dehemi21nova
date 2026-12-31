@@ -2,7 +2,7 @@
   <a href="#dino-loop">
     <picture>
       <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/dehemi21nova/dehemi21nova/main/assets/profile-drop-small.svg">
-      <img src="assets/profile-drop-large.svg" width="840" alt="Hi, I’m Dehemi Wijesuriya 👋 — Information Technology Undergraduate at KDU🎓 | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development. A pixel dinosaur drops beside the greeting and jumps over cacti to collect coins.">
+      <img src="assets/profile-drop-large.svg" width="840" alt="Hi, I’m Dehemi Wijesuriya 👋 — Information Technology Undergraduate at KDU🎓 DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development. A pixel dinosaur drops beside the greeting and jumps over cacti to collect coins.">
     </picture>
   </a>
 </p>
