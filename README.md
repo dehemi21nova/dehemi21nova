@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nova-run-dehemi21.spectacularreindeer2048.chatgpt.site"><img src="assets/nova-run.svg" width="760" alt="Play Nova Run — jump with Space, ↑ or a tap"></a>
+  <img src="assets/nova-run.svg?v=2" width="760" alt="Pixel dinosaur running and jumping over cacti">
 </p>
 
 ## About me
