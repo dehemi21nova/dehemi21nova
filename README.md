@@ -10,6 +10,10 @@
   | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development
 </p>
 
+<p align="center">
+  <a href="https://nova-run-dehemi21.spectacularreindeer2048.chatgpt.site"><img src="assets/nova-run.svg" width="760" alt="Play Nova Run — jump with Space, ↑ or a tap"></a>
+</p>
+
 ## About me
 
 I’m an **Information Technology undergraduate at General Sir John Kotelawala Defence University (KDU)** in Sri Lanka. I enjoy designing intuitive interfaces, exploring DevOps and AI, and sharing what I learn with fellow students. I’m also following the **Microsoft Student Ambassador pathway** to develop my leadership skills.
