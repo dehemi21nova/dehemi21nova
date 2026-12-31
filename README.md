@@ -50,4 +50,4 @@ I’m an **Information Technology undergraduate at General Sir John Kotelawala D
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/dehemiwijesuriya" title="Connect on LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/dehemiwijesuriya" title="Connect on LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn"></a>
