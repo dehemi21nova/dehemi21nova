@@ -50,4 +50,9 @@ I’m an **Information Technology undergraduate at General Sir John Kotelawala D
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/dehemiwijesuriya" title="Connect on LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/dehemiwijesuriya"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://github.com/dehemi21nova"><img src="https://cdn.simpleicons.org/github/24292F/FFFFFF" width="20" height="20" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f310.svg" width="20" height="20" alt="Portfolio" title="Portfolio">&nbsp;&nbsp;
+<a href="mailto:hello.dehemiwijesuriya@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="20" height="20" alt="Email" title="Email"></a>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/facebook/facebook-original.svg" width="20" height="20" alt="Facebook" title="Facebook">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/instagram/E4405F" width="20" height="20" alt="Instagram" title="Instagram">
