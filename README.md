@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/nova-run.svg?v=2" width="760" alt="Pixel dinosaur running and jumping over cacti">
+  <a><img src="assets/dino-loop.svg" width="760" alt="Pixel dinosaur running and jumping over cacti"></a>
 </p>
 
 ## About me
