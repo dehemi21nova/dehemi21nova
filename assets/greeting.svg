@@ -4,17 +4,17 @@
     text { font: bold 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #7656d6 }
     @media (prefers-color-scheme: dark) { text { fill: #c4b5fd } }
     @media (prefers-reduced-motion: no-preference) {
-      #reveal { animation: typing 5s infinite }
-      #cursor { animation: follow 5s infinite, blink .5s step-end infinite }
+      #reveal { animation: typing 2.16s infinite }
+      #cursor { animation: follow 2.16s infinite, blink .5s step-end infinite }
       @keyframes typing {
-        0% { width: 0px; animation-timing-function: steps(26, end) }
-        41.6% { width: 533px; animation-timing-function: step-end }
-        43.2%, 100% { width: 584px }
+        0% { width: 20.5px; animation-timing-function: steps(25, end) }
+        92.592593% { width: 533px; animation-timing-function: step-end }
+        96.296296%, 100% { width: 584px }
       }
       @keyframes follow {
-        0% { transform: translateX(0); animation-timing-function: steps(26, end) }
-        41.6% { transform: translateX(533px); animation-timing-function: step-end }
-        43.2%, 100% { transform: translateX(580px) }
+        0% { transform: translateX(20.5px); animation-timing-function: steps(25, end) }
+        92.592593% { transform: translateX(533px); animation-timing-function: step-end }
+        96.296296%, 100% { transform: translateX(580px) }
       }
       @keyframes blink { 0% { opacity: 1 } 65%,100% { opacity: 0 } }
     }
