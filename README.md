@@ -10,18 +10,6 @@
   | DevOps Enthusiast | UI/UX Engineering | GitHub &amp; Microsoft Technologies | Exploring AI &amp; Software Development
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dehemiwijesuriya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://dehemi-badge.onrender.com/"><img src="https://img.shields.io/badge/Try_my_3D_badge-7145AE?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Try my 3D badge"></a>
-  <a href="https://github.com/dehemi21nova?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"></a>
-</p>
-
-<p align="center">
-  <a href="#about-me">About me</a> ·
-  <a href="#tech-stack">Tech stack</a> ·
-  <a href="#connect">Connect</a>
-</p>
-
 ## About me
 
 I’m an **Information Technology undergraduate at General Sir John Kotelawala Defence University (KDU)** in Sri Lanka. I enjoy designing intuitive interfaces, exploring DevOps and AI, and sharing what I learn with fellow students. I’m also following the **Microsoft Student Ambassador pathway** to develop my leadership skills.
