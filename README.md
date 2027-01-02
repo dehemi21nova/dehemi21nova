@@ -13,25 +13,33 @@ I’m an **Information Technology undergraduate at General Sir John Kotelawala D
 
 ## Tech stack
 
-**Frontend**
+**Languages & styling**
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-087F99?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-087F99?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend**
+**Frontend & animation**
 
-![Node.js](https://img.shields.io/badge/Node.js-387C36?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-444444?style=flat-square&logo=express&logoColor=white) ![Java](https://img.shields.io/badge/Java-B94712?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-457B24?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) ![Motion](https://img.shields.io/badge/Motion-6146CC?style=flat-square)
 
-**Databases & APIs**
+**Backend & APIs**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-247849?style=flat-square&logo=mongodb&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563B7?style=flat-square) ![Socket.IO](https://img.shields.io/badge/Socket.IO-333333?style=flat-square&logo=socketdotio&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-387C36?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-444444?style=flat-square&logo=express&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563B7?style=flat-square) ![Socket.IO](https://img.shields.io/badge/Socket.IO-333333?style=flat-square&logo=socketdotio&logoColor=white) ![Nodemailer](https://img.shields.io/badge/Nodemailer-36668A?style=flat-square)
 
-**3D & Mapping**
+**Database & authentication**
 
-![Three.js](https://img.shields.io/badge/Three.js-151515?style=flat-square&logo=threedotjs&logoColor=white) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-2069A6?style=flat-square&logo=react&logoColor=white) ![Rapier](https://img.shields.io/badge/Rapier-7145AE?style=flat-square) ![Leaflet](https://img.shields.io/badge/Leaflet-457523?style=flat-square&logo=leaflet&logoColor=white) ![React Leaflet](https://img.shields.io/badge/React_Leaflet-0D7474?style=flat-square&logo=react&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-247849?style=flat-square&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-252A35?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-**Developer Tools**
+**3D & physics**
 
-![Git](https://img.shields.io/badge/Git-D74225?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6441B5?style=flat-square&logo=vite&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1769CF?style=flat-square&logo=githubactions&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-151515?style=flat-square&logo=threedotjs&logoColor=white) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-2069A6?style=flat-square&logo=react&logoColor=white) ![Drei](https://img.shields.io/badge/Drei-146A8A?style=flat-square&logo=react&logoColor=white) ![Rapier](https://img.shields.io/badge/Rapier-7145AE?style=flat-square)
+
+**Mapping**
+
+![Leaflet](https://img.shields.io/badge/Leaflet-457523?style=flat-square&logo=leaflet&logoColor=white) ![React Leaflet](https://img.shields.io/badge/React_Leaflet-0D7474?style=flat-square&logo=react&logoColor=white) ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-456E39?style=flat-square&logo=openstreetmap&logoColor=white)
+
+**Development & deployment**
+
+![Git](https://img.shields.io/badge/Git-D74225?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6441B5?style=flat-square&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1769CF?style=flat-square&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-242433?style=flat-square&logo=render&logoColor=white)
 
 ## Connect
 
